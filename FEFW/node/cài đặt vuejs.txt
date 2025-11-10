@@ -1,0 +1,13 @@
+1.kiểm tra môi trường nodejs trên máy 
+win +r-> cmd->"npm -v"và "node -v"
+2.Cài đặt extention để hỗ trợ code vue
+ + cài vue (officaial)
+ + vue 3 snippets
+3. khởi tạo mã nguồn vuejs
+- mở teminal chạy lệnh "npm create vue@latest fefw-wd2072"
++ chỉ tích chọn EsLint
++Bước tiếp theo bỏ qua (Enter luôn)
++ Bước skip all thì chọn "yes"
+- Sau khi chạy có project " fefw-wd2072" thì mở terminal (cd vào project)
+- Chạy lệnh "npm i" hoặc "npm install"
+- Sau khi chạy xg ,project có pakege node_modules thì chạy lệnh "npm run dev" để khởi tạo
